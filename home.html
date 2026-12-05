@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Say bye to ingrown hairs · Bushbalm landing concept (by Dhruv Paleja)</title>
+<style>
+@font-face{font-family:Mont;src:url(https://bushbalm.com/cdn/shop/t/495/assets/mont-regular.woff2?v=180173765178991088981792587879) format("woff2");font-weight:400}
+@font-face{font-family:Mont;src:url(https://bushbalm.com/cdn/shop/t/495/assets/mont-semibold.woff2?v=139850983125688161441792587879) format("woff2");font-weight:600}
+@font-face{font-family:Mont;src:url(https://bushbalm.com/cdn/shop/t/495/assets/mont-bold.woff2?v=90154118189237913391792587879) format("woff2");font-weight:700}
+@font-face{font-family:Mont;src:url(https://bushbalm.com/cdn/shop/t/495/assets/mont-light.woff2?v=9933761382174944031792587879) format("woff2");font-weight:300}
+:root{--brown:#271710;--peach:#f9e2c9;--coral:#f8a086;--red:#a8192e;--cream:#fff8f1;--line:#ecdccb}
+*{box-sizing:border-box}
+body{margin:0;font-family:Mont,Montserrat,system-ui,sans-serif;color:var(--brown);background:var(--cream)}
+.bar{background:var(--red);color:#fff;text-align:center;font-weight:600;font-size:14px;padding:10px;letter-spacing:.02em}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 48px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{font-family:"Brush Script MT","Segoe Script",cursive;font-size:38px;line-height:1}
+header nav{display:flex;gap:30px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.pill{border-radius:999px;padding:14px 26px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;display:inline-block}
+.dark{background:var(--brown);color:#fff}.light{background:#fff;color:var(--brown);border:1.5px solid var(--brown)}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:600px;background:var(--peach)}
+.hero .l{padding:72px 56px;display:flex;flex-direction:column;justify-content:center}
+.chip{align-self:flex-start;background:#fff;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;letter-spacing:.05em}
+h1{font-size:clamp(48px,5.8vw,86px);line-height:.98;letter-spacing:-.03em;font-weight:700;margin:20px 0 18px}
+h1 em{font-style:italic;color:var(--red)}
+.sub{font-size:19px;line-height:1.55;font-weight:400;max-width:520px;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;margin-top:34px;font-size:13.5px;font-weight:600}
+.trust b{display:block;font-size:22px;font-weight:700}
+.hero .r{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 60% 45%,#ffd3bf 0,#f8a086 55%,#f39274 100%)}
+.hero .r img{width:78%;max-width:560px;mix-blend-mode:multiply}
+.badge{position:absolute;right:36px;top:36px;width:128px;height:128px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:13px;line-height:1.2;transform:rotate(-8deg)}
+.badge b{font-size:34px;line-height:1}
+.review{position:absolute;left:30px;bottom:30px;background:#fff;border-radius:18px;padding:14px 18px;max-width:300px;font-size:14px;line-height:1.45;box-shadow:0 18px 40px rgba(39,23,16,.15)}
+.review b{display:block;color:var(--red);letter-spacing:2px}
+.pick{max-width:1180px;margin:70px auto 0;padding:0 24px}
+.pick h2{font-size:44px;letter-spacing:-.02em;margin:0 0 8px;font-weight:700}
+.pick>p{font-size:18px;margin:0 0 24px}
+.opts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.opts button{font:inherit;font-weight:700;font-size:15px;border:1.5px solid var(--brown);background:#fff;color:var(--brown);border-radius:999px;padding:12px 20px;cursor:pointer}
+.opts button.on{background:var(--brown);color:#fff}
+.res{display:grid;grid-template-columns:.9fr 1.1fr;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.res .img{background:var(--peach);display:flex;align-items:center;justify-content:center;padding:30px;min-height:380px}
+.res .img img{max-width:88%;max-height:340px;mix-blend-mode:multiply}
+.res .txt{padding:40px}
+.res small{font-weight:700;letter-spacing:.06em;color:var(--red);text-transform:uppercase;font-size:13px}
+.res h3{font-size:32px;margin:8px 0 6px;letter-spacing:-.02em}
+.res .stars{font-size:14px;font-weight:600;margin-bottom:18px}
+.steps{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--cream);border-radius:16px;padding:14px 16px;font-size:15.5px;line-height:1.45}
+.steps li span{flex:none;width:30px;height:30px;border-radius:50%;background:var(--coral);display:flex;align-items:center;justify-content:center;font-weight:700}
+.ugc{max-width:1180px;margin:70px auto 0;padding:0 24px}
+.ugc h2{font-size:36px;letter-spacing:-.02em;margin:0 0 18px}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ph{aspect-ratio:9/16;border-radius:24px;background:var(--brown);color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.ph:before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,var(--c1),var(--c2));opacity:.9}
+.ph *{position:relative}
+.ph i{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.85}
+.ph b{font-size:20px;line-height:1.2;margin:6px 0}
+.ph p{margin:0;font-size:13.5px;line-height:1.4;opacity:.92}
+.ph img{position:absolute!important;top:12%;left:50%;width:62%;transform:translateX(-50%);mix-blend-mode:multiply;opacity:.95}
+.cap{position:absolute!important;top:50%;left:14px;right:14px;background:#fff;color:var(--brown);border-radius:10px;padding:8px 10px;font-weight:700;font-size:15px;text-align:center;animation:pop 3s infinite}
+@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.foot{max-width:1180px;margin:60px auto 40px;padding:0 24px;font-size:12.5px;color:#6b5a50}
+@media(max-width:900px){.hero,.res{grid-template-columns:1fr}.phones{grid-template-columns:1fr 1fr}header nav{display:none}.hero .l{padding:44px 24px}}
+</style>
+</head>
+<body>
+<div class="bar">20% off your first order · Made in Canada 🇨🇦</div>
+<header><img src="https://bushbalm.com/cdn/shop/files/bushbalm-logo-full-rt.png?width=500" alt="Bushbalm" style="height:40px;filter:brightness(.22)"><nav><span>Shop</span><span>Best sellers</span><span>Bundles + sets</span><span>Take our quiz</span></nav><a class="pill dark" href="#pick">Find my routine</a></header>
+
+<section class="hero">
+<div class="l">
+<span class="chip">INGROWN HAIRS · RAZOR BURN · RAZOR BUMPS</span>
+<h1>Say bye to <em>ingrown hairs.</em></h1>
+<p class="sub">The 2-step routine 1,949 reviewers swear by. Soften with oil, exfoliate with scrub, and your next shave or wax goes smoother.</p>
+<div class="ctas"><a class="pill dark" href="https://bushbalm.com/products/routine-ingrown-treatment">Shop the 2-step routine</a><a class="pill light" href="#pick">What's bugging you?</a></div>
+<div class="trust"><span><b>1,949</b>reviews on the routine</span><span><b>Gyno</b>approved</span><span><b>Made</b>in Canada</span></div>
+</div>
+<div class="r">
+<img src="https://bushbalm.com/cdn/shop/files/1_Nude_2Step_Product_1024x1024.png?v=1787665526" alt="Bushbalm 2-Step Ingrown Hair Routine">
+<div class="badge"><b>20%</b>off your<br>first order</div>
+<div class="review"><b>★★★★★</b>"my holy grail routine for preventing ingrowns and razor bumps!!" · Bushbalm creator partner</div>
+</div>
+</section>
+
+<section class="pick" id="pick">
+<h2>What's bugging you?</h2>
+<p>Tap one. We'll show you the routine and how to use it.</p>
+<div class="opts" id="opts">
+<button class="on" data-k="ingrown">Ingrown hairs</button>
+<button data-k="bumps">Razor bumps</button>
+<button data-k="burn">Razor burn</button>
+<button data-k="wax">Post-wax bumps</button>
+</div>
+<div class="res">
+<div class="img"><img id="ri" src="" alt=""></div>
+<div class="txt">
+<small id="rk"></small>
+<h3 id="rt"></h3>
+<div class="stars" id="rs"></div>
+<ul class="steps" id="rl"></ul>
+<a class="pill dark" id="ra" href="#">Shop this routine</a>
+</div>
+</div>
+</section>
+
+<section class="ugc">
+<h2>The ads that send people here</h2>
+<div class="phones">
+<div class="ph" style="--c1:#f8a086;--c2:#a8192e"><img src="https://bushbalm.com/cdn/shop/files/1_Nude_2Step_Product_1024x1024.png?v=1787665526" alt=""><span class="cap">POV: no more ingrowns</span><i>CREATOR · 9:16 · 20s</i><b>Shower-shelf routine</b><p>Oil before, scrub after, one week of results in three cuts.</p></div>
+<div class="ph" style="--c1:#271710;--c2:#7a4a35"><img src="https://bushbalm.com/cdn/shop/files/1_watermelonSugar_2Step_Product.png" alt=""><span class="cap">he tried my routine 👀</span><i>COUPLE · 9:16 · 15s</i><b>His razor bumps too</b><p>The same 2-step, on his beard line.</p></div>
+<div class="ph" style="--c1:#f9e2c9;--c2:#f8a086;color:var(--brown)"><img src="https://bushbalm.com/cdn/shop/files/1_Smooth_Clear_Nude_Product_1024x1024.png?v=1796135448" alt=""><span class="cap">esthetician's take</span><i>PRO · 4:5 · 20s</i><b>Waxer explains</b><p>Why exfoliating between waxes means fewer bumps.</p></div>
+<div class="ph" style="--c1:#a8192e;--c2:#4a0d18"><img src="https://bushbalm.com/cdn/shop/files/1_Nude_2Step_Product_1024x1024.png?v=1787665526" alt=""><span class="cap">20% off, first order</span><i>OFFER · 9:16 · 10s</i><b>Text-led cut</b><p>Your best review, the routine, the code.</p></div>
+</div>
+</section>
+
+<p class="foot">Unsolicited landing-page concept by Dhruv Paleja, not affiliated with Bushbalm. Product photos, review counts, product descriptions and the "20% off first order", "Gynecologist Approved" and "Made in Canada" lines are Bushbalm's own, from bushbalm.com and its Meta ads. The quoted line is from a Bushbalm creator-partner ad. Routine steps are draft copy for the concept, for your team to approve. No data is collected.</p>
+<script>
+const R={
+ingrown:{k:"For ingrown hairs",t:"2-Step Ingrown Hair Routine",s:"★★★★★ 1,949 reviews",i:"https://bushbalm.com/cdn/shop/files/1_Nude_2Step_Product_1024x1024.png?v=1787665526",a:"https://bushbalm.com/products/routine-ingrown-treatment",l:["Ingrown Hair Oil softens skin and hair before and after you shave or wax.","Exfoliating Scrub 2 to 3 times a week keeps hairs from getting trapped.","Repeat every week. Skin gets more resilient, so fewer outbreaks."]},
+bumps:{k:"For razor bumps",t:"2-Step Ingrown Hair Routine",s:"★★★★★ 1,949 reviews",i:"https://bushbalm.com/cdn/shop/files/1_watermelonSugar_2Step_Product.png",a:"https://bushbalm.com/products/ingrown-hair-routine-watermelon-sugar",l:["Oil first, so the razor glides instead of dragging.","Scrub between shaves to clear the dead skin bumps form under.","Try the Watermelon Sugar scent if you want it to smell like summer."]},
+burn:{k:"For razor burn",t:"2-Step Ingrown Hair Routine",s:"★★★★★ 1,949 reviews",i:"https://bushbalm.com/cdn/shop/files/1_Nude_2Step_Product_1024x1024.png?v=1787665526",a:"https://bushbalm.com/products/routine-ingrown-treatment",l:["Soften skin and hair with the oil before you shave.","Shave with the grain, then oil again to calm the skin.","Scrub on off days, never right after a fresh shave."]},
+wax:{k:"For post-wax bumps",t:"Smooth & Clear Bundle",s:"★★★★★ 132 reviews",i:"https://bushbalm.com/cdn/shop/files/1_Smooth_Clear_Nude_Product_1024x1024.png?v=1796135448",a:"https://bushbalm.com/products/the-ultimate-ingrown-hair-routine",l:["Roller Rescue: AHA + BHA chemical exfoliant on a steel roll-on.","Roll it on bumps after waxing or shaving.","Pair with the oil and scrub for the full routine."]}
+};
+function show(k){const r=R[k];ri.src=r.i;ri.alt=r.t;rk.textContent=r.k;rt.textContent=r.t;rs.textContent=r.s;ra.href=r.a;rl.innerHTML=r.l.map((x,i)=>`<li><span>${i+1}</span>${x}</li>`).join('');document.querySelectorAll('#opts button').forEach(b=>b.classList.toggle('on',b.dataset.k===k))}
+document.getElementById('opts').addEventListener('click',e=>{if(e.target.dataset.k)show(e.target.dataset.k)});show('ingrown');
+</script>
+</body>
+</html>
